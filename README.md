@@ -4,13 +4,17 @@ OrderFlow is a .NET 10 project that explores how to keep order data consistent a
 
 ## Current status
 
-The repository contains an ASP.NET Core Web API with the sample `GET /weatherforecast` endpoint and OpenAPI enabled in development. The business modules, database access, background worker, and automated tests are still pending. The architecture below describes the intended design.
+The solution contains two .NET 10 hosts. `OrderFlow.Api` serves the sample `GET /weatherforecast` endpoint and exposes OpenAPI in development. `OrderFlow.Worker` starts independently and waits for shutdown. No background jobs are registered yet.
+
+To run the worker from the repository root, use `dotnet run --project src/OrderFlow.Worker`. Press Ctrl+C to stop it. The API can run without the worker.
+
+The business modules, database access, outbox processing, and automated tests are still pending.
 
 ## Scope
 
 The first workflow will be placing an order. The API will check that the customer exists, validate each item against the catalog, and calculate the total on the server. Each order will keep the unit prices used at checkout so that a later price change won't rewrite a customer's purchase history.
 
-The proposed modular monolith will run locally as one application. Each module will own its data and expose a small set of operations to the others.
+The API and worker will run as separate processes and share the same business modules. Each module will own its data and expose a small set of operations to the others.
 
 | Module | Responsibilities |
 | --- | --- |

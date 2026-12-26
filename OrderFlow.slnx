@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="src/OrderFlow.Api/OrderFlow.Api.csproj" />
+  <Project Path="src/OrderFlow.Worker/OrderFlow.Worker.csproj" Id="6650ea0e-7123-4da0-856c-36e7bc24a81e" />
 </Solution>
