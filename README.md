@@ -8,7 +8,9 @@ The solution contains two .NET 10 hosts. `OrderFlow.Api` serves the sample `GET 
 
 To run the worker from the repository root, use `dotnet run --project src/OrderFlow.Worker`. Press Ctrl+C to stop it. The API can run without the worker.
 
-The business modules, database access, outbox processing, and automated tests are still pending.
+`OrderFlow.BuildingBlocks.Domain` provides entity identity, aggregate versioning, pending domain events, and a domain exception. Run `dotnet test OrderFlow.slnx` from the repository root to check these behaviors.
+
+The business modules, database access, and outbox processing are still pending.
 
 ## Scope
 

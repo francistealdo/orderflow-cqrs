@@ -1,4 +1,10 @@
 <Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/OrderFlow.BuildingBlocks.Domain/OrderFlow.BuildingBlocks.Domain.csproj" Id="98898272-adeb-45d8-876f-d8f756ed5bb3" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/OrderFlow.BuildingBlocks.Domain.Tests/OrderFlow.BuildingBlocks.Domain.Tests.csproj" />
+  </Folder>
   <Project Path="src/OrderFlow.Api/OrderFlow.Api.csproj" />
   <Project Path="src/OrderFlow.Worker/OrderFlow.Worker.csproj" Id="6650ea0e-7123-4da0-856c-36e7bc24a81e" />
 </Solution>
