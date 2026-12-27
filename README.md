@@ -10,6 +10,8 @@ To run the worker from the repository root, use `dotnet run --project src/OrderF
 
 `OrderFlow.BuildingBlocks.Domain` provides entity identity, aggregate versioning, pending domain events, and a domain exception. Run `dotnet test OrderFlow.slnx` from the repository root to check these behaviors.
 
+`OrderFlow.BuildingBlocks.Application` defines typed commands, queries, and their asynchronous handlers. Write handlers can use `IUnitOfWork.SaveChangesAsync` to persist a module's pending changes.
+
 The business modules, database access, and outbox processing are still pending.
 
 ## Scope

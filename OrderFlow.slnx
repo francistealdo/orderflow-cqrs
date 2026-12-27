@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/OrderFlow.BuildingBlocks.Application/OrderFlow.BuildingBlocks.Application.csproj" />
     <Project Path="src/BuildingBlocks/OrderFlow.BuildingBlocks.Domain/OrderFlow.BuildingBlocks.Domain.csproj" Id="98898272-adeb-45d8-876f-d8f756ed5bb3" />
   </Folder>
   <Folder Name="/Tests/">
